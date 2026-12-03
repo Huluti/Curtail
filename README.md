@@ -78,6 +78,7 @@ Curtail uses a number of open source projects to work properly:
 - [Scour](https://gitlab.com/inkscape/extras/scour)
 
 ## Translations
+
 Translation of this project takes place on the GNOME translation platform,
 [Damned Lies](https://l10n.gnome.org/module/Curtail). For further
 information on how to join a language team, or even to create one, please see
