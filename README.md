@@ -64,6 +64,18 @@ The app can then be removed with:
 
     sudo ninja uninstall
 
+## Optional image generator
+
+Set `CURTAIL_IMAGE_GENERATOR` to the absolute path of a trusted Python
+script before launching the desktop application to show **Generate…**.
+The button runs the script with `python3 -I -X utf8` in its directory,
+with your permissions. Sandboxed installations may restrict access.
+
+On success, print only the absolute path of a regular PNG, JPEG or WebP
+file in the same directory as the script. Exit successfully with no output
+to cancel, or exit with a nonzero status to signal failure.
+The application will ask for confirmation before starting compression with the current settings.
+
 ## Tech
 
 Curtail uses a number of open source projects to work properly:
