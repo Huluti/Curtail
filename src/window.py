@@ -1,5 +1,6 @@
 import os
 import subprocess
+from pathlib import Path
 from gi.repository import Gtk, Gdk, Gio, GLib, Adw
 
 from .compressors.png_compressor import PNGCompressor
@@ -54,6 +55,10 @@ class CurtailWindow(Adw.ApplicationWindow):
 
         self.build_ui()
         self.create_actions()
+        if os.environ.get("CURTAIL_IMAGE_GENERATOR"):
+            button = Gtk.Button(label=_("Generate…"))
+            button.connect("clicked", self._generate_image)
+            self.headerbar.pack_start(button)
         self.show_view("home")
 
         self.manager = CompressionManager(self.settings)
@@ -63,6 +68,88 @@ class CurtailWindow(Adw.ApplicationWindow):
         self.manager.register_compressor(SVGCompressor)
 
         self.result_item_manager = ResultItemManager(self.settings)
+
+    def _generate_image(self, button):
+        """Run an explicitly configured local script without blocking GTK."""
+        script = Path(os.environ.get("CURTAIL_IMAGE_GENERATOR", ""))
+
+        def report(message):
+            self.toast_overlay.add_toast(Adw.Toast(title=message))
+
+        def ready():
+            return self.filechooser_button_headerbar.get_sensitive()
+
+        def finished(child, result):
+            button.set_sensitive(True)
+            try:
+                ok, output, _stderr = child.communicate_utf8_finish(result)
+                if not self.get_application():
+                    return
+                if not ok or not child.get_successful():
+                    report(_("Image generation failed."))
+                    return
+                if not output.strip():
+                    return  # Cancelled
+                path = Path(output.rstrip("\r\n"))
+                if (
+                    path.parent != script.parent
+                    or path.is_symlink()
+                    or not path.is_file()
+                    or path.suffix.lower() not in (".png", ".jpg", ".jpeg", ".webp")
+                ):
+                    report(_("Expected an image next to the generator script."))
+                    return
+                if not ready():
+                    report(_("Busy. Open the saved image manually when finished."))
+                    return
+                self._confirm_generated_image(path)
+            except (GLib.Error, OSError, ValueError):
+                report(_("Could not load the generated image."))
+
+        if not ready():
+            report(_("Please wait for the current operation to finish."))
+            return
+        if not script.is_absolute() or not script.is_file():
+            report(_("Configure an absolute path to a Python script."))
+            return
+        launcher = Gio.SubprocessLauncher.new(
+            Gio.SubprocessFlags.STDOUT_PIPE | Gio.SubprocessFlags.STDERR_SILENCE
+        )
+        launcher.set_cwd(str(script.parent))
+        try:
+            child = launcher.spawnv(["python3", "-I", "-X", "utf8", str(script)])
+        except GLib.Error:
+            report(_("Could not start the image generator."))
+            return
+        button.set_sensitive(False)
+        child.communicate_utf8_async(None, None, finished)
+
+    def _confirm_generated_image(self, path):
+        def respond(dialog, response):
+            if response != "compress" or not self.get_application():
+                return
+            if (
+                not self.filechooser_button_headerbar.get_sensitive()
+                or path.is_symlink()
+                or not path.is_file()
+            ):
+                self.toast_overlay.add_toast(
+                    Adw.Toast(title=_("Unable to start compression."))
+                )
+                return
+            self.show_view("loading")
+            self.compress_files([Gio.File.new_for_path(str(path))])
+
+        dialog = Adw.AlertDialog.new(
+            _("Compress generated image?"),
+            _("Depending on your settings, compression may overwrite the saved image."),
+        )
+        dialog.add_response("cancel", _("Cancel"))
+        dialog.add_response("compress", _("Compress"))
+        dialog.set_default_response("cancel")
+        dialog.set_close_response("cancel")
+        dialog.connect("response", respond)
+        dialog.present(self)
 
     def build_ui(self):
         # Set icons
