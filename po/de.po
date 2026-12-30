@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: curtail\n"
 "Report-Msgid-Bugs-To: https://github.com/Huluti/Curtail/issues\n"
-"POT-Creation-Date: 2025-01-12 20:47+0000\n"
-"PO-Revision-Date: 2025-02-07 20:31+0100\n"
+"POT-Creation-Date: 2026-10-09 12:08+0000\n"
+"PO-Revision-Date: 2026-12-27 17:00+0100\n"
 "Last-Translator: Philipp Kiemle <l10n@prly.mozmail.com>\n"
 "Language-Team: German - Germany <>\n"
 "Language: de_DE\n"
@@ -20,26 +20,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.5\n"
 
-#: data/com.github.huluti.Curtail.appdata.xml.in:7
-#: data/com.github.huluti.Curtail.desktop.in:3 data/ui/window.ui:4
-#: data/ui/window.ui:33
-msgid "Curtail"
-msgstr "Curtail"
-
-#: data/com.github.huluti.Curtail.appdata.xml.in:8
-#: data/com.github.huluti.Curtail.desktop.in:5
+#: data/com.github.huluti.Curtail.metainfo.xml.in.in:8
+#: data/com.github.huluti.Curtail.desktop.in.in:4
 msgid "Compress your images"
-msgstr "Komprimieren Ihrer Bilder"
+msgstr "Komprimieren Sie Ihre Bilder"
 
-#: data/com.github.huluti.Curtail.appdata.xml.in:10
+#: data/com.github.huluti.Curtail.metainfo.xml.in.in:11
 msgid ""
 "Optimize your images with Curtail, a useful image compressor that supports "
 "PNG, JPEG, WebP and SVG file types."
 msgstr ""
-"Optimiere deine Bilder mit Curtail, einem nützlichen Bild-Kompressor der die "
-"Dateiformate PNG, JPEG, WebP, und SVG unterstützt."
+"Optimieren Sie Ihre Bilder mit Curtail, einem nützlichen Bildkompressor, "
+"der die Dateiformate PNG, JPEG, WebP und SVG unterstützt."
 
-#: data/com.github.huluti.Curtail.appdata.xml.in:11
+#: data/com.github.huluti.Curtail.metainfo.xml.in.in:14
 msgid ""
 "It supports both lossless and lossy compression modes with an option to "
 "whether keep or not metadata of images."
@@ -47,13 +41,13 @@ msgstr ""
 "Es unterstützt verlustfreie und verlustbehaftete Komprimierung, wobei die "
 "Metadaten von Bildern optional behalten oder entfernt werden können."
 
-#. developer_name tag deprecated with Appstream 1.0
-#: data/com.github.huluti.Curtail.appdata.xml.in:14
-msgid "Hugo Posnic"
-msgstr "Hugo Posnic"
+#: data/com.github.huluti.Curtail.desktop.in.in:2 data/ui/window.blp:29
+#: data/ui/window.blp:53 data/ui/window.blp:78
+msgid "Curtail"
+msgstr "Curtail"
 
 #. Keywords, do not translate
-#: data/com.github.huluti.Curtail.desktop.in:15
+#: data/com.github.huluti.Curtail.desktop.in.in:15
 msgid "compress;optimize;image;photo;"
 msgstr "compress;optimize;image;photo;komprimieren;optimieren;Bild;Foto;"
 
@@ -66,389 +60,445 @@ msgid "Save the compressed image into a new file."
 msgstr "Komprimiertes Bild als neue Datei speichern."
 
 #: data/com.github.huluti.Curtail.gschema.xml:11
-msgid "Enable recursive compression in folders"
-msgstr "Rekursive Komprimierung in Verzeichnissen aktivieren"
+msgid "Select the mode to append text for a new file"
+msgstr "Modus zum Anhängen von Text an neue Dateien wählen"
 
 #: data/com.github.huluti.Curtail.gschema.xml:12
-msgid "This setting enable compression in a recursive way in folders."
-msgstr "Diese Einstellung aktiviert rekursive Komprimierung in Verzeichnissen."
+msgid ""
+"Set how to append the additional text (as suffix or prefix) for a new file."
+msgstr ""
+"Festlegen, wie der zusätzliche Text an neue Dateien angehängt wird (als "
+"Suffix oder Präfix)."
 
 #: data/com.github.huluti.Curtail.gschema.xml:16
+msgid "Enable recursive compression in folders"
+msgstr "Rekursive Komprimierung in Ordnern aktivieren"
+
+#: data/com.github.huluti.Curtail.gschema.xml:17
+msgid "This setting enable compression in a recursive way in folders."
+msgstr "Diese Einstellung aktiviert die rekursive Komprimierung in Ordnern."
+
+#: data/com.github.huluti.Curtail.gschema.xml:21
 msgid "Preserve metadata"
 msgstr "Metadaten behalten"
 
-#: data/com.github.huluti.Curtail.gschema.xml:17
+#: data/com.github.huluti.Curtail.gschema.xml:22
 msgid "This setting preserves metadata of images."
 msgstr "Diese Einstellung behält die Metadaten von Bildern bei."
 
-#: data/com.github.huluti.Curtail.gschema.xml:21
+#: data/com.github.huluti.Curtail.gschema.xml:26
 msgid "Preserve file permissions and timestamps if possible"
-msgstr "Datei-Attribute und Zeitstempel beibehalten, sofern möglich"
+msgstr "Dateiberechtigungen und Zeitstempel beibehalten, sofern möglich"
 
-#: data/com.github.huluti.Curtail.gschema.xml:22
+#: data/com.github.huluti.Curtail.gschema.xml:27
 msgid "This setting file permissions and timestamps of images if possible."
 msgstr ""
-"Diese Einstellung behält die Metadaten und Zeitstempel von Bildern bei."
+"Diese Einstellung behält die Dateiberechtigungen und Zeitstempel von "
+"Bildern nach Möglichkeit bei."
 
-#: data/com.github.huluti.Curtail.gschema.xml:26
+#: data/com.github.huluti.Curtail.gschema.xml:31
 msgid "Enable lossy mode"
 msgstr "Verlustbehafteten Modus aktivieren"
 
-#: data/com.github.huluti.Curtail.gschema.xml:27
-msgid "Use lossy mode to compress images."
-msgstr "Verwende den verlustbehafteten Modus zum Komprimieren von Bildern."
-
-#: data/com.github.huluti.Curtail.gschema.xml:31
-msgid "Suffix to append at end of new file"
-msgstr "Angehängter Zusatz am Ende der neuen Datei"
-
 #: data/com.github.huluti.Curtail.gschema.xml:32
-msgid "Suffix to append at end of new file."
-msgstr "Angehängter Zusatz am Ende der neuen Datei."
+msgid "Use lossy mode to compress images."
+msgstr "Den verlustbehafteten Modus zum Komprimieren von Bildern verwenden."
 
 #: data/com.github.huluti.Curtail.gschema.xml:36
-msgid "PNG Lossy Compression Level"
-msgstr "PNG Verlustbehafteter Komprimierungsgrad"
+msgid "Suffix/Prefix to append at new file"
+msgstr "An neue Dateien anzuhängendes Suffix/Präfix"
 
 #: data/com.github.huluti.Curtail.gschema.xml:37
-msgid "Lossy compression level to use for PNG images."
-msgstr "Verlustbehafteter Komprimierungsgrad für PNG-Bilder."
+msgid "Suffix/Prefix to append at new file."
+msgstr "An neue Dateien anzuhängendes Suffix/Präfix."
 
 #: data/com.github.huluti.Curtail.gschema.xml:41
-msgid "PNG Lossless Compression Level"
-msgstr "PNG Verlustfreier Komprimierungsgrad"
+msgid "PNG Lossy Compression Level"
+msgstr "Grad der verlustbehafteten PNG-Komprimierung"
 
 #: data/com.github.huluti.Curtail.gschema.xml:42
-msgid "Lossless compression level to use for PNG images."
-msgstr "Verlustfreier Komprimierungsgrad für PNG-Bilder."
+msgid "Lossy compression level to use for PNG images."
+msgstr "Grad der verlustbehafteten Komprimierung für PNG-Bilder."
 
 #: data/com.github.huluti.Curtail.gschema.xml:46
-msgid "JPG Lossy Compression Level"
-msgstr "JPG Verlustbehafteter Komprimierungsgrad"
+msgid "PNG Lossless Compression Level"
+msgstr "Grad der verlustfreien PNG-Komprimierung"
 
 #: data/com.github.huluti.Curtail.gschema.xml:47
-msgid "Lossy compression level to use for JPG images."
-msgstr "Verlustbehafteter Komprimierungsgrad für JPG-Bilder."
+msgid "Lossless compression level to use for PNG images."
+msgstr "Grad der verlustfreien Komprimierung für PNG-Bilder."
 
 #: data/com.github.huluti.Curtail.gschema.xml:51
-msgid "WebP Lossy Compression Level"
-msgstr "WebP Verlustbehafteter Komprimierungsgrad"
+msgid "JPG Lossy Compression Level"
+msgstr "Grad der verlustbehafteten JPG-Komprimierung"
 
 #: data/com.github.huluti.Curtail.gschema.xml:52
-msgid "Lossy compression level to use for WebP images."
-msgstr "Verlustbehafteter Komprimierungsgrad für WebP-Bilder."
+msgid "Lossy compression level to use for JPG images."
+msgstr "Grad der verlustbehafteten Komprimierung für JPG-Bilder."
 
 #: data/com.github.huluti.Curtail.gschema.xml:56
-msgid "WebP Lossless Compression Level"
-msgstr "WebP Verlustfreier Komprimierungsgrad"
+msgid "WebP Lossy Compression Level"
+msgstr "Grad der verlustbehafteten WebP-Komprimierung"
 
 #: data/com.github.huluti.Curtail.gschema.xml:57
-msgid "Lossless compression level to use for WebP images."
-msgstr "Verlustfreier Komprimierungsgrad für WebP-Bilder."
+msgid "Lossy compression level to use for WebP images."
+msgstr "Grad der verlustbehafteten Komprimierung für WebP-Bilder."
 
 #: data/com.github.huluti.Curtail.gschema.xml:61
-msgid "Enable progressive encoding for JPEG images"
-msgstr "Progressives Encodieren für JPEG-Bilder aktivieren"
+msgid "WebP Lossless Compression Level"
+msgstr "Grad der verlustfreien WebP-Komprimierung"
 
 #: data/com.github.huluti.Curtail.gschema.xml:62
-msgid "Optionally encode jpeg images progressively."
-msgstr "Optionales progressives Encodieren von JPEG-Bildern."
+msgid "Lossless compression level to use for WebP images."
+msgstr "Grad der verlustfreien Komprimierung für WebP-Bilder."
 
 #: data/com.github.huluti.Curtail.gschema.xml:66
+msgid "Enable progressive encoding for JPEG images"
+msgstr "Progressive Kodierung für JPEG-Bilder aktivieren"
+
+#: data/com.github.huluti.Curtail.gschema.xml:67
+msgid "Optionally encode jpeg images progressively."
+msgstr "JPEG-Bilder wahlweise progressiv kodieren."
+
+#: data/com.github.huluti.Curtail.gschema.xml:71
 msgid "Enable maximum compression for SVG images"
 msgstr "Maximalen Komprimierungsgrad für SVG-Bilder aktivieren"
 
-#: data/com.github.huluti.Curtail.gschema.xml:67
+#: data/com.github.huluti.Curtail.gschema.xml:72
 msgid "Enable maximum cleaning of SVG images."
 msgstr "Maximales Bereinigen von SVG-Bildern aktivieren."
 
-#: data/com.github.huluti.Curtail.gschema.xml:71 data/ui/preferences.ui:43
+#: data/com.github.huluti.Curtail.gschema.xml:76 data/ui/preferences.blp:50
 msgid "Compression Timeout"
 msgstr "Zeitbegrenzung für Komprimierung"
 
-#: data/com.github.huluti.Curtail.gschema.xml:72
+#: data/com.github.huluti.Curtail.gschema.xml:77
 msgid "Compression timeout for each image."
-msgstr "Zeitbegrenzung für Komprimierung; für jedes einzelne Bild."
+msgstr "Zeitbegrenzung für die Komprimierung jedes einzelnen Bildes."
 
-#: data/ui/help_overlay.ui:11
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Allgemein"
-
-#: data/ui/help_overlay.ui:14
-msgctxt "shortcut window"
-msgid "Select File"
-msgstr "Datei wählen"
-
-#: data/ui/help_overlay.ui:20
-msgctxt "shortcut window"
+#: data/ui/preferences.blp:5 data/ui/window.blp:12
 msgid "Preferences"
 msgstr "Einstellungen"
 
-#: data/ui/help_overlay.ui:26
-msgctxt "shortcut window"
-msgid "Keyboard Shortcuts"
-msgstr "Tastenkombinationen"
-
-#: data/ui/help_overlay.ui:32
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Beenden"
-
-#: data/ui/preferences.ui:4 data/ui/menu.ui:10
-msgid "Preferences"
-msgstr "Einstellungen"
-
-#: data/ui/preferences.ui:8
+#: data/ui/preferences.blp:9
 msgid "General"
 msgstr "Allgemein"
 
-#: data/ui/preferences.ui:14
+#: data/ui/preferences.blp:14
 msgid "Safe Mode"
 msgstr "Sicherer Modus"
 
-#: data/ui/preferences.ui:15
+#: data/ui/preferences.blp:15
 msgid "Save the compressed image in a new file"
 msgstr "Komprimiertes Bild als neue Datei speichern"
 
-#: data/ui/preferences.ui:20
-msgid "New File Suffix"
-msgstr ""
+#: data/ui/preferences.blp:19
+msgid "Naming Mode"
+msgstr "Benennungsmodus"
 
-#: data/ui/preferences.ui:25
+#: data/ui/preferences.blp:20
+msgid "Select between suffix and prefix"
+msgstr "Zwischen Suffix und Präfix wählen"
+
+#: data/ui/preferences.blp:24
+msgid "Suffix"
+msgstr "Suffix"
+
+#: data/ui/preferences.blp:25
+msgid "Prefix"
+msgstr "Präfix"
+
+#: data/ui/preferences.blp:31
+msgid "New File Suffix/Prefix"
+msgstr "Suffix/Präfix für neue Dateien"
+
+#: data/ui/preferences.blp:35
 msgid "Recursive Compression"
 msgstr "Rekursive Komprimierung"
 
-#: data/ui/preferences.ui:26
+#: data/ui/preferences.blp:36
 msgid "Enable or disable compression through subdirectories"
-msgstr ""
+msgstr "Komprimierung in Unterordnern aktivieren oder deaktivieren"
 
-#: data/ui/preferences.ui:31
+#: data/ui/preferences.blp:40
 msgid "Keep Metadata"
 msgstr "Metadaten behalten"
 
-#: data/ui/preferences.ui:32
+#: data/ui/preferences.blp:41
 msgid "Keep metadata chunks that do not affect rendering"
-msgstr ""
+msgstr "Metadatenblöcke behalten, die die Darstellung nicht beeinflussen"
 
-#: data/ui/preferences.ui:37
+#: data/ui/preferences.blp:45
 msgid "Keep File Attributes When Possible"
-msgstr "Datei-Attribute beibehalten, sofern möglich"
+msgstr "Dateiattribute beibehalten, sofern möglich"
 
-#: data/ui/preferences.ui:38
+#: data/ui/preferences.blp:46
 msgid ""
 "Ensure the new file has the same permissions and timestamps as the original "
 "file"
 msgstr ""
+"Sicherstellen, dass die neue Datei dieselben Berechtigungen und "
+"Zeitstempel wie die ursprüngliche Datei hat"
 
-#: data/ui/preferences.ui:44
+#: data/ui/preferences.blp:51
 msgid "Set the timeout between images"
-msgstr ""
+msgstr "Zeitbegrenzung pro Bild festlegen"
 
-#: data/ui/preferences.ui:62
+#: data/ui/preferences.blp:65
 msgid "Formats"
 msgstr "Formate"
 
-#: data/ui/preferences.ui:69 data/ui/preferences.ui:100
-#: data/ui/preferences.ui:124
+#: data/ui/preferences.blp:72 data/ui/preferences.blp:98
+#: data/ui/preferences.blp:118
 msgid "Lossy Compression"
 msgstr "Verlustbehaftete Komprimierung"
 
-#: data/ui/preferences.ui:70 data/ui/preferences.ui:101
-#: data/ui/preferences.ui:125
+#: data/ui/preferences.blp:73 data/ui/preferences.blp:99
+#: data/ui/preferences.blp:119
 msgid "Set the quality of the generated image, 100 is the best quality"
-msgstr ""
+msgstr "Qualität des erzeugten Bildes festlegen, 100 ist die beste Qualität"
 
-#: data/ui/preferences.ui:82 data/ui/preferences.ui:137
-msgid "Lossless Compression Level"
-msgstr "Grad der verlustfreien Komprimierung"
+#: data/ui/preferences.blp:83 data/ui/preferences.blp:129
+msgid "Lossless Compression"
+msgstr "Verlustfreie Komprimierung"
 
-#: data/ui/preferences.ui:83 data/ui/preferences.ui:138
-msgid "Set the level of the compression, 6 is the highest but slowest level"
-msgstr ""
+#: data/ui/preferences.blp:84 data/ui/preferences.blp:130
+msgid "Set the level of compression, 6 is the highest but slowest level"
+msgstr "Komprimierungsgrad festlegen, 6 ist die höchste, aber langsamste Stufe"
 
-#: data/ui/preferences.ui:113
+#: data/ui/preferences.blp:109
 msgid "Progressive Encode"
-msgstr "Progressive Encodierung"
+msgstr "Progressive Kodierung"
 
-#: data/ui/preferences.ui:114
+#: data/ui/preferences.blp:110
 msgid "Enable incremental image rendering, going from blurry to clear"
-msgstr ""
+msgstr "Schrittweisen Bildaufbau aktivieren, von unscharf zu scharf"
 
-#: data/ui/preferences.ui:155
+#: data/ui/preferences.blp:144
 msgid "Maximum Compression Level"
 msgstr "Maximaler Komprimierungsgrad"
 
-#: data/ui/preferences.ui:156
+#: data/ui/preferences.blp:145
 msgid "This can be more destructive for the image"
-msgstr "Kann mehr Schäden am Bild verursachen"
+msgstr "Kann das Bild stärker beschädigen"
 
-#: data/ui/menu.ui:6
-msgid "Bulk Compress Directory"
-msgstr ""
-
-#: data/ui/menu.ui:14
-msgid "Keyboard Shortcuts"
-msgstr "Tastenkombinationen"
-
-#: data/ui/menu.ui:18
-msgid "About Curtail"
-msgstr "Info zu Curtail"
-
-#: data/ui/window.ui:19 src/window.py:267
-msgid "Browse Files"
-msgstr "Dateien durchsuchen"
-
-#: data/ui/window.ui:26
-msgid "Clear Results"
-msgstr "Ergebnisse löschen"
-
-#: data/ui/window.ui:40
-msgid "Main Menu"
-msgstr "Hauptmenü"
-
-#: data/ui/window.ui:51
-msgid "_Change Mode"
-msgstr "_Modus wechseln"
-
-#: data/ui/window.ui:52
-msgid "Images will be overwritten, proceed carefully"
-msgstr "Bilder werden überschrieben, fahren Sie vorsichtig fort"
-
-#: data/ui/window.ui:60
-msgid "Drop images here to compress them"
-msgstr "Lege Bilder hier ab, um sie zu komprimieren"
-
-#: data/ui/window.ui:66
-msgid "_Browse Files"
-msgstr "_Dateien durchsuchen"
-
-#: data/ui/window.ui:85
-msgid "Lossless"
-msgstr "Verlustfrei"
-
-#: data/ui/window.ui:97
-msgid "Lossy"
-msgstr "Verlustbehaftet"
-
-#: src/compressor.py:105
-msgid "Compression has reached the configured timeout of {} seconds."
-msgstr ""
-"Komprimierung hat die eingestellte Zeitbegrenzung von {} Sekunden erreicht."
-
-#: src/compressor.py:109
-msgid "An unknown error has occurred"
-msgstr "Ein unbekannter Fehler ist aufgetreten"
-
-#: src/compressor.py:149
-msgid "Can't find the compressed file"
-msgstr "Die komprimierte Datei kann nicht gefunden werden"
-
-#: src/tools.py:32
-msgid "All images"
-msgstr "Alle Bilder"
-
-#: src/tools.py:39
-msgid "PNG images"
-msgstr "PNG-Bilder"
-
-#: src/tools.py:43
-msgid "JPEG images"
-msgstr "JPEG-Bilder"
-
-#: src/tools.py:47
-msgid "WebP images"
-msgstr "WebP-Bilder"
-
-#: src/tools.py:51
-msgid "SVG images"
-msgstr "SVG-Bilder"
-
-#: src/tools.py:153 src/tools.py:160 src/tools.py:167 src/tools.py:174
-#: src/tools.py:181 src/tools.py:211
-msgid "Version not found"
-msgstr "Version nicht gefunden"
-
-#: src/window.py:144
-msgid "Skipped"
-msgstr "Übersprungen"
-
-#: src/window.py:162
+#: data/ui/result-item-row.blp:8 data/ui/result-item-row.blp:34
 msgid "More Information"
 msgstr "Weitere Informationen"
 
-#: src/window.py:169
+#: data/ui/result-item-row.blp:18
 msgid ""
 "Compression was skipped because compressing the file would have resulted in "
 "a larger file size."
 msgstr ""
+"Die Komprimierung wurde übersprungen, da die Datei dadurch größer geworden"
+" wäre."
 
-#: src/window.py:232
+#: data/ui/shortcuts-dialog.blp:6
+msgctxt "shortcuts dialog"
+msgid "General"
+msgstr "Allgemein"
+
+#: data/ui/shortcuts-dialog.blp:9
+msgctxt "shortcuts dialog"
+msgid "Select File"
+msgstr "Datei wählen"
+
+#: data/ui/shortcuts-dialog.blp:14
+msgctxt "shortcuts dialog"
+msgid "Preferences"
+msgstr "Einstellungen"
+
+#: data/ui/shortcuts-dialog.blp:19
+msgctxt "shortcuts dialog"
+msgid "Keyboard Shortcuts"
+msgstr "Tastenkombinationen"
+
+#: data/ui/shortcuts-dialog.blp:24
+msgctxt "shortcuts dialog"
+msgid "Quit"
+msgstr "Beenden"
+
+#: data/ui/window.blp:7
+msgid "Bulk Compress Directory"
+msgstr "Alle Bilder eines Ordners komprimieren"
+
+#: data/ui/window.blp:17
+msgid "Keyboard Shortcuts"
+msgstr "Tastenkombinationen"
+
+#: data/ui/window.blp:22
+msgid "About Curtail"
+msgstr "Info zu Curtail"
+
+#: data/ui/window.blp:41 src/window.py:220
+msgid "Browse Files"
+msgstr "Dateien durchsuchen"
+
+#: data/ui/window.blp:48
+msgid "Clear Results"
+msgstr "Ergebnisse löschen"
+
+#: data/ui/window.blp:60
+msgid "Main Menu"
+msgstr "Hauptmenü"
+
+#: data/ui/window.blp:71
+msgid "_Change Mode"
+msgstr "_Modus wechseln"
+
+#: data/ui/window.blp:72
+msgid "Images will be overwritten, proceed carefully"
+msgstr "Bilder werden überschrieben, fahren Sie vorsichtig fort"
+
+#: data/ui/window.blp:79
+msgid "Drop images here to compress them"
+msgstr "Legen Sie Bilder hier ab, um sie zu komprimieren"
+
+#: data/ui/window.blp:90
+msgid "_Browse Files"
+msgstr "_Dateien durchsuchen"
+
+#: data/ui/window.blp:105
+msgid "Lossless"
+msgstr "Verlustfrei"
+
+#: data/ui/window.blp:110
+msgid "Lossy"
+msgstr "Verlustbehaftet"
+
+#: data/ui/window.blp:119
+msgid "Analyzing Images"
+msgstr "Bilder werden analysiert"
+
+#: data/ui/window.blp:120
+msgid "Analyzing your images before compression…"
+msgstr "Ihre Bilder werden vor der Komprimierung analysiert …"
+
+#: src/compressor.py:43
+msgid "An unknown error has occurred."
+msgstr "Ein unbekannter Fehler ist aufgetreten."
+
+#: src/compressor.py:82
+msgid "Can't find the compressed file"
+msgstr "Die komprimierte Datei kann nicht gefunden werden"
+
+#: src/tools.py:14
+msgid "All images"
+msgstr "Alle Bilder"
+
+#: src/tools.py:21
+msgid "PNG images"
+msgstr "PNG-Bilder"
+
+#: src/tools.py:25
+msgid "JPEG images"
+msgstr "JPEG-Bilder"
+
+#: src/tools.py:29
+msgid "WebP images"
+msgstr "WebP-Bilder"
+
+#: src/tools.py:33
+msgid "SVG images"
+msgstr "SVG-Bilder"
+
+#: src/tools.py:109 src/tools.py:116 src/tools.py:123 src/tools.py:130
+#: src/tools.py:137 src/tools.py:162
+msgid "Version not found"
+msgstr "Version nicht gefunden"
+
+#: src/window.py:149
+msgid "Skipped"
+msgstr "Übersprungen"
+
+#: src/window.py:181
 msgid "Open Image"
 msgstr "Bild öffnen"
 
-#: src/window.py:233
+#: src/window.py:182
 msgid "Show in Folder"
-msgstr "In Ordner anzeigen"
+msgstr "Im Ordner anzeigen"
 
-#: src/window.py:254
-msgid "Safe mode with '{}' suffix"
-msgstr "Bilder werden mit dem <b>Zusatz '{}'</b> gespeichert"
-
-#: src/window.py:257
+#: src/window.py:210
 msgid "Overwrite mode"
-msgstr "Überschreiben-Modus"
+msgstr "Überschreibmodus"
 
-#: src/window.py:284
+#: src/window.py:238
 msgid "Browse Directories"
-msgstr "Verzeichnisse durchsuchen"
+msgstr "Ordner durchsuchen"
 
-#: src/window.py:309 src/window.py:315
+#: src/window.py:264 src/window.py:273
 msgid "Are you sure you want to compress images in these directories?"
-msgstr "Möchten Sie die Bilder in diesen Verzeichnissen wirklich komprimieren?"
+msgstr "Möchten Sie die Bilder in diesen Ordnern wirklich komprimieren?"
 
-#: src/window.py:310
+#: src/window.py:266
 msgid ""
 "All of the images in the directories selected and their subdirectories will "
 "be compressed. The original images will not be modified."
 msgstr ""
+"Alle Bilder in den ausgewählten Ordnern und deren Unterordnern werden "
+"komprimiert. Die ursprünglichen Bilder werden nicht verändert."
 
-#: src/window.py:316
+#: src/window.py:275
 msgid ""
 "All of the images in the directories selected and their subdirectories will "
 "be compressed and overwritten!"
 msgstr ""
+"Alle Bilder in den ausgewählten Ordnern und deren Unterordnern werden "
+"komprimiert und überschrieben!"
 
-#: src/window.py:319
+#: src/window.py:280
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: src/window.py:320
+#: src/window.py:281
 msgid "Compress"
-msgstr "Komprimiere"
+msgstr "Komprimieren"
 
-#: src/window.py:389
+#: src/window.py:319
 msgid "No files found"
 msgstr "Keine Dateien gefunden"
 
-#: src/window.py:399
-msgid "This file doesn't exist."
-msgstr "Diese Datei existiert nicht."
-
-#: src/window.py:404
-msgid "Format of this file is not supported."
-msgstr "Das Format von dieser Datei wird nicht unterstützt."
-
-#: src/window.py:460
+#: src/window.py:370
 msgid "translator-credits"
 msgstr ""
 "Onno Giesmann\n"
 "MoonlightWave-12\n"
 "Philipp Kiemle <l10n@prly.mozmail.com>"
 
-#: src/window.py:464
+#: src/window.py:374
 msgid "Contributors"
 msgstr "Beitragende"
+
+#~ msgid "Hugo Posnic"
+#~ msgstr "Hugo Posnic"
+
+#~ msgctxt "shortcut window"
+#~ msgid "General"
+#~ msgstr "Allgemein"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "Einstellungen"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "Tastenkombinationen"
+
+#~ msgid "Compression has reached the configured timeout of {} seconds."
+#~ msgstr ""
+#~ "Komprimierung hat die eingestellte Zeitbegrenzung von {} Sekunden "
+#~ "erreicht."
+
+#~ msgid "Safe mode with '{}' suffix"
+#~ msgstr "Bilder werden mit dem <b>Zusatz '{}'</b> gespeichert"
+
+#~ msgid "This file doesn't exist."
+#~ msgstr "Diese Datei existiert nicht."
+
+#~ msgid "Format of this file is not supported."
+#~ msgstr "Das Format von dieser Datei wird nicht unterstützt."
 
 #~ msgid "Here's the changelog of this version:"
 #~ msgstr "Hier sind die Änderungen in dieser Version:"
@@ -710,8 +760,8 @@ msgstr "Beitragende"
 
 #~ msgid "Improve handling of filenames to avoid some errors (e.g., folders)"
 #~ msgstr ""
-#~ "Verbessertes Handhaben von Dateinamen, um einige Fehler zu vermeiden (z."
-#~ "B. Ordner)"
+#~ "Verbessertes Handhaben von Dateinamen, um einige Fehler zu vermeiden "
+#~ "(z.B. Ordner)"
 
 #~ msgid "Various fixes"
 #~ msgstr "Verschiedene Fehlerbehebungen"
