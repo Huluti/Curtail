@@ -6,11 +6,11 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: curtail\n"
+"Project-Id-Version: Curtail\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-05-07 10:37+0200\n"
-"PO-Revision-Date: 2024-08-26 13:51+0200\n"
-"Last-Translator: Milo Ivir <mail@mivirtype.de>\n"
+"POT-Creation-Date: 2026-10-06 13:47+0900\n"
+"PO-Revision-Date: 2027-01-01 17:07+0100\n"
+"Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: \n"
 "Language: hr\n"
 "MIME-Version: 1.0\n"
@@ -18,14 +18,14 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.10\n"
 
-#: data/com.github.huluti.Curtail.appdata.xml.in:8
-#: data/com.github.huluti.Curtail.desktop.in:5
+#: data/com.github.huluti.Curtail.metainfo.xml.in.in:8
+#: data/com.github.huluti.Curtail.desktop.in.in:4
 msgid "Compress your images"
 msgstr "Komprimiraj slike"
 
-#: data/com.github.huluti.Curtail.appdata.xml.in:10
+#: data/com.github.huluti.Curtail.metainfo.xml.in.in:11
 msgid ""
 "Optimize your images with Curtail, a useful image compressor that supports "
 "PNG, JPEG, WebP and SVG file types."
@@ -33,7 +33,7 @@ msgstr ""
 "Optimiraj slike pomoću aplikacije Curtail – korisna aplikacija za "
 "komprimiranje PNG, JPEG, WebP i SVG slika."
 
-#: data/com.github.huluti.Curtail.appdata.xml.in:11
+#: data/com.github.huluti.Curtail.metainfo.xml.in.in:14
 msgid ""
 "It supports both lossless and lossy compression modes with an option to "
 "whether keep or not metadata of images."
@@ -41,15 +41,15 @@ msgstr ""
 "Podržava komprimiranje bez gubitka i s gubitkom, uz mogućnost čuvanja ili ne "
 "čuvanja metapodataka slika."
 
-#: data/com.github.huluti.Curtail.desktop.in:3 data/ui/window.ui:4
-#: data/ui/window.ui:31
+#: data/com.github.huluti.Curtail.desktop.in.in:2 data/ui/window.blp:29
+#: data/ui/window.blp:53 data/ui/window.blp:78
 msgid "Curtail"
 msgstr "Curtail"
 
 #. Keywords, do not translate
-#: data/com.github.huluti.Curtail.desktop.in:15
+#: data/com.github.huluti.Curtail.desktop.in.in:15
 msgid "compress;optimize;image;photo;"
-msgstr "compress;optimize;image;photo;komprimiraj;optimiraj;slika;fotografija;"
+msgstr "komprimiraj;optimiraj;slika;fotografija;"
 
 #: data/com.github.huluti.Curtail.gschema.xml:6
 msgid "Save into a new file"
@@ -60,174 +60,230 @@ msgid "Save the compressed image into a new file."
 msgstr "Spremi koprimiranu sliku u novu datoteku."
 
 #: data/com.github.huluti.Curtail.gschema.xml:11
+msgid "Select the mode to append text for a new file"
+msgstr "Odaberi modus za dodavanja teksta za novu datoteku"
+
+#: data/com.github.huluti.Curtail.gschema.xml:12
+msgid ""
+"Set how to append the additional text (as suffix or prefix) for a new file."
+msgstr ""
+"Postavi kako dodati dodatni tekst (kao sufiks ili prefiks) za novu datoteku."
+
+#: data/com.github.huluti.Curtail.gschema.xml:16
 msgid "Enable recursive compression in folders"
 msgstr "Aktiviraj rekurzivno komprimiranje u mapama"
 
-#: data/com.github.huluti.Curtail.gschema.xml:12
+#: data/com.github.huluti.Curtail.gschema.xml:17
 msgid "This setting enable compression in a recursive way in folders."
 msgstr "Ova postavka aktivira rekurzivno komprimiranje u mapama."
 
-#: data/com.github.huluti.Curtail.gschema.xml:16
-msgid "Keep metadata"
+#: data/com.github.huluti.Curtail.gschema.xml:21
+msgid "Preserve metadata"
 msgstr "Sačuvaj metapodatke"
 
-#: data/com.github.huluti.Curtail.gschema.xml:17
 #: data/com.github.huluti.Curtail.gschema.xml:22
 msgid "This setting preserves metadata of images."
 msgstr "Ova postavka čuva metapodatke slike."
 
-#: data/com.github.huluti.Curtail.gschema.xml:21
-msgid "Preserve file attributes if possible"
-msgstr "Sačuvaj atribute datoteke ako je moguće"
-
 #: data/com.github.huluti.Curtail.gschema.xml:26
+msgid "Preserve file permissions and timestamps if possible"
+msgstr "Sačuvaj dozvole za datoteke i vremenske oznake ako je moguće"
+
+#: data/com.github.huluti.Curtail.gschema.xml:27
+msgid "This setting file permissions and timestamps of images if possible."
+msgstr ""
+"Ova opcija postavlja dozvole za datoteke i vremenske oznake slika ako je "
+"moguće."
+
+#: data/com.github.huluti.Curtail.gschema.xml:31
+msgid "Enable custom export directory"
+msgstr "Omogući prilagođeni direktorij za izvoz"
+
+#: data/com.github.huluti.Curtail.gschema.xml:32
+msgid "Save compressed images into a specific directory."
+msgstr "Spremi komprimirane slike u određeni direktorij."
+
+#: data/com.github.huluti.Curtail.gschema.xml:36
+msgid "Custom export directory"
+msgstr "Prilagođeni direktorij za izvoz"
+
+#: data/com.github.huluti.Curtail.gschema.xml:37
+msgid "Directory path where compressed images will be saved."
+msgstr "Putanja direktorija u koju će se spremati komprimirane slike."
+
+#: data/com.github.huluti.Curtail.gschema.xml:41
+msgid "Use suffix/prefix in custom export directory"
+msgstr "Koristi sufiks/prefiks u prilagođenom direktoriju za izvoz"
+
+#: data/com.github.huluti.Curtail.gschema.xml:42
+msgid ""
+"Apply the configured suffix or prefix to images saved in the custom export "
+"directory."
+msgstr ""
+"Primijeni konfigurirani sufiks ili prefiks na slike spremljene u "
+"prilagođenom direktoriju za izvoz."
+
+#: data/com.github.huluti.Curtail.gschema.xml:46
 msgid "Enable lossy mode"
 msgstr "Aktiviraj komprimiranje s gubitkom"
 
-#: data/com.github.huluti.Curtail.gschema.xml:27
+#: data/com.github.huluti.Curtail.gschema.xml:47
 msgid "Use lossy mode to compress images."
 msgstr "Koristi komprimiranje slika s gubitkom kvalitete."
 
-#: data/com.github.huluti.Curtail.gschema.xml:31
-msgid "Suffix to append at end of new file"
-msgstr "Dodaj sufiks na kraj nove datoteke"
+#: data/com.github.huluti.Curtail.gschema.xml:51
+msgid "Suffix/Prefix to append at new file"
+msgstr "Sufiks/Prefiks koji će se dodati pri novoj datoteci"
 
-#: data/com.github.huluti.Curtail.gschema.xml:32
-msgid "Suffix to append at end of new file."
-msgstr "Dodaj sufiks na kraj nove datoteke."
+#: data/com.github.huluti.Curtail.gschema.xml:52
+msgid "Suffix/Prefix to append at new file."
+msgstr "Sufiks/Prefiks koji će se dodati pri novoj datoteci."
 
-#: data/com.github.huluti.Curtail.gschema.xml:36
+#: data/com.github.huluti.Curtail.gschema.xml:56
 msgid "PNG Lossy Compression Level"
 msgstr "Razina komprimiranja PNG-a s gubitkom"
 
-#: data/com.github.huluti.Curtail.gschema.xml:37
+#: data/com.github.huluti.Curtail.gschema.xml:57
 msgid "Lossy compression level to use for PNG images."
 msgstr "Razina komprimiranja s gubitkom koja se koristi za PNG slike."
 
-#: data/com.github.huluti.Curtail.gschema.xml:41
+#: data/com.github.huluti.Curtail.gschema.xml:61
 msgid "PNG Lossless Compression Level"
 msgstr "Razina komprimiranja PNG-a bez gubitka"
 
-#: data/com.github.huluti.Curtail.gschema.xml:42
+#: data/com.github.huluti.Curtail.gschema.xml:62
 msgid "Lossless compression level to use for PNG images."
 msgstr "Razina komprimiranja bez gubitka koja se koristi za PNG slike."
 
-#: data/com.github.huluti.Curtail.gschema.xml:46
+#: data/com.github.huluti.Curtail.gschema.xml:66
 msgid "JPG Lossy Compression Level"
 msgstr "Razina komprimiranja JPG-a s gubitkom"
 
-#: data/com.github.huluti.Curtail.gschema.xml:47
+#: data/com.github.huluti.Curtail.gschema.xml:67
 msgid "Lossy compression level to use for JPG images."
 msgstr "Razina komprimiranja s gubitkom koja se koristi za JPG slike."
 
-#: data/com.github.huluti.Curtail.gschema.xml:51
+#: data/com.github.huluti.Curtail.gschema.xml:71
 msgid "WebP Lossy Compression Level"
 msgstr "Razina komprimiranja WebP-a s gubitkom"
 
-#: data/com.github.huluti.Curtail.gschema.xml:52
+#: data/com.github.huluti.Curtail.gschema.xml:72
 msgid "Lossy compression level to use for WebP images."
 msgstr "Razina komprimiranja s gubitkom koja se koristi za WebP slike."
 
-#: data/com.github.huluti.Curtail.gschema.xml:56
+#: data/com.github.huluti.Curtail.gschema.xml:76
 msgid "WebP Lossless Compression Level"
 msgstr "Razina komprimiranja WebP-a bez gubitka"
 
-#: data/com.github.huluti.Curtail.gschema.xml:57
+#: data/com.github.huluti.Curtail.gschema.xml:77
 msgid "Lossless compression level to use for WebP images."
 msgstr "Razina komprimiranja bez gubitka koja se koristi za WebP slike."
 
-#: data/com.github.huluti.Curtail.gschema.xml:61
-#| msgid "Enable progressive encoding for jpegs"
-msgid "Enable progressive encoding for JPEG images."
-msgstr "Aktiviraj progresivno komprimiranje za JPEG slike."
+#: data/com.github.huluti.Curtail.gschema.xml:81
+msgid "Enable progressive encoding for JPEG images"
+msgstr "Aktiviraj progresivno komprimiranje za JPEG slike"
 
-#: data/com.github.huluti.Curtail.gschema.xml:62
+#: data/com.github.huluti.Curtail.gschema.xml:82
 msgid "Optionally encode jpeg images progressively."
 msgstr "Opcionalno kodiraj jpeg slike progresivno."
 
-#: data/com.github.huluti.Curtail.gschema.xml:66
-#| msgid "Lossless compression level to use for PNG images."
-msgid "Enable maximum compression for SVG images."
-msgstr "Aktiviraj maksimalno komprimiranje za SVG slike."
+#: data/com.github.huluti.Curtail.gschema.xml:86
+msgid "Enable maximum compression for SVG images"
+msgstr "Aktiviraj maksimalno komprimiranje za SVG slike"
 
-#: data/com.github.huluti.Curtail.gschema.xml:67
-msgid "Optionally enable maximum cleaning of SVG images."
-msgstr "Opcionalno aktiviraj maksimalno čišćenje SVG slika."
+#: data/com.github.huluti.Curtail.gschema.xml:87
+msgid "Enable maximum cleaning of SVG images."
+msgstr "Omogući maksimalno čišćenje SVG slika."
 
-#: data/com.github.huluti.Curtail.gschema.xml:71 data/ui/preferences.ui:67
+#: data/com.github.huluti.Curtail.gschema.xml:91 data/ui/preferences.blp:76
 msgid "Compression Timeout"
 msgstr "Vremensko ograničenje komprimiranja"
 
-#: data/com.github.huluti.Curtail.gschema.xml:72
+#: data/com.github.huluti.Curtail.gschema.xml:92
 msgid "Compression timeout for each image."
 msgstr "Vremensko ograničenje komprimiranja za svaku sliku."
 
-#: data/ui/help_overlay.ui:11
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Općenito"
-
-#: data/ui/help_overlay.ui:14
-msgctxt "shortcut window"
-msgid "Select File"
-msgstr "Odaberi datoteku"
-
-#: data/ui/help_overlay.ui:20
-msgctxt "shortcut window"
+#: data/ui/preferences.blp:5 data/ui/window.blp:12
 msgid "Preferences"
 msgstr "Postavke"
 
-#: data/ui/help_overlay.ui:26
-msgctxt "shortcut window"
-msgid "Keyboard Shortcuts"
-msgstr "Tipkovni prečaci"
-
-#: data/ui/help_overlay.ui:32
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Zatvori aplikaciju"
-
-#: data/ui/preferences.ui:4 data/ui/menu.ui:10
-msgid "Preferences"
-msgstr "Postavke"
-
-#: data/ui/preferences.ui:8
+#: data/ui/preferences.blp:9
 msgid "General"
 msgstr "Općenito"
 
-#: data/ui/preferences.ui:14
+#: data/ui/preferences.blp:14
 msgid "Safe Mode"
 msgstr "Siguran modus"
 
-#: data/ui/preferences.ui:15
+#: data/ui/preferences.blp:15
 msgid "Save the compressed image in a new file"
 msgstr "Spremi koprimiranu sliku u novu datoteku"
 
-#: data/ui/preferences.ui:26
-msgid "New File Suffix"
-msgstr "Sufiks za nove datoteke"
+#: data/ui/preferences.blp:19
+msgid "Naming Mode"
+msgstr "Modus imenovanja"
 
-#: data/ui/preferences.ui:31
+#: data/ui/preferences.blp:20
+msgid "Select between suffix and prefix"
+msgstr "Odaberi između sufiksa i prefiksa"
+
+#: data/ui/preferences.blp:24
+msgid "Suffix"
+msgstr "Sufiks"
+
+#: data/ui/preferences.blp:25
+msgid "Prefix"
+msgstr "Prefiks"
+
+#: data/ui/preferences.blp:31
+msgid "New File Suffix/Prefix"
+msgstr "Sufiks/Prefiks za nove datoteke"
+
+#: data/ui/preferences.blp:35
+msgid "Custom Export Directory"
+msgstr "Prilagođeni direktorij za izvoz"
+
+#: data/ui/preferences.blp:36
+msgid "Save compressed images in a specific directory"
+msgstr "Spremi komprimirane slike u određeni direktorij"
+
+#: data/ui/preferences.blp:40
+msgid "Export Directory"
+msgstr "Direktorij za izvoz"
+
+#: data/ui/preferences.blp:41 src/preferences.py:193
+msgid "No directory selected"
+msgstr "Nijedan direktorij nije odabran"
+
+#: data/ui/preferences.blp:55
+msgid "Use Suffix/Prefix in Export Directory"
+msgstr "Koristi sufiks/prefiks u direktoriju za izvoz"
+
+#: data/ui/preferences.blp:56
+msgid "Apply the configured suffix or prefix to exported images"
+msgstr "Primijeni konfigurirani sufiks ili prefiks na izvezene slike"
+
+#: data/ui/preferences.blp:61
 msgid "Recursive Compression"
 msgstr "Rekurzivno komprimiranje"
 
-#: data/ui/preferences.ui:32
+#: data/ui/preferences.blp:62
 msgid "Enable or disable compression through subdirectories"
 msgstr "Aktiviraj ili deaktiviraj komprimiranje u podmapama"
 
-#: data/ui/preferences.ui:43
+#: data/ui/preferences.blp:66
 msgid "Keep Metadata"
 msgstr "Sačuvaj metapodatke"
 
-#: data/ui/preferences.ui:44
+#: data/ui/preferences.blp:67
 msgid "Keep metadata chunks that do not affect rendering"
 msgstr "Sačuvaj dijelove metapodataka koji ne utječu na iscrtavanje"
 
-#: data/ui/preferences.ui:55
+#: data/ui/preferences.blp:71
 msgid "Keep File Attributes When Possible"
 msgstr "Sačuvaj atribute datoteke kada je moguće"
 
-#: data/ui/preferences.ui:56
+#: data/ui/preferences.blp:72
 msgid ""
 "Ensure the new file has the same permissions and timestamps as the original "
 "file"
@@ -235,151 +291,204 @@ msgstr ""
 "Osiguraj da nova datoteka ima iste dozvole i vremenske oznake kao izvorna "
 "datoteka"
 
-#: data/ui/preferences.ui:68
+#: data/ui/preferences.blp:77
 msgid "Set the timeout between images"
 msgstr "Postavi vremenskog ograničenja između slika"
 
-#: data/ui/preferences.ui:92
+#: data/ui/preferences.blp:91
 msgid "Formats"
 msgstr "Formati"
 
-#: data/ui/preferences.ui:99 data/ui/preferences.ui:142
-#: data/ui/preferences.ui:178
+#: data/ui/preferences.blp:98 data/ui/preferences.blp:124
+#: data/ui/preferences.blp:144
 msgid "Lossy Compression"
 msgstr "Komprimiranje s gubitkom"
 
-#: data/ui/preferences.ui:100 data/ui/preferences.ui:143
-#: data/ui/preferences.ui:179
+#: data/ui/preferences.blp:99 data/ui/preferences.blp:125
+#: data/ui/preferences.blp:145
 msgid "Set the quality of the generated image, 100 is the best quality"
 msgstr "Postavi kvalitetu generirane slike, 100 je najbolja kvaliteta"
 
-#: data/ui/preferences.ui:118 data/ui/preferences.ui:197
-msgid "Lossless Compression Level"
+#: data/ui/preferences.blp:109 data/ui/preferences.blp:155
+msgid "Lossless Compression"
 msgstr "Komprimiranje bez gubitka"
 
-#: data/ui/preferences.ui:119 data/ui/preferences.ui:198
-msgid "Set the level of the compression, 6 is the highest but slowest level"
+#: data/ui/preferences.blp:110 data/ui/preferences.blp:156
+msgid "Set the level of compression, 6 is the highest but slowest level"
 msgstr "Postavi razinu komprimiranja, 6 je najviša ali najsporija razina"
 
-#: data/ui/preferences.ui:161
+#: data/ui/preferences.blp:135
 msgid "Progressive Encode"
 msgstr "Progresivno kodiranje"
 
-#: data/ui/preferences.ui:162
+#: data/ui/preferences.blp:136
 msgid "Enable incremental image rendering, going from blurry to clear"
 msgstr ""
 "Aktiviraj inkrementalno iscrtavanje slike, prelazeći od mutne do jasne slike"
 
-#: data/ui/preferences.ui:221
+#: data/ui/preferences.blp:170
 msgid "Maximum Compression Level"
 msgstr "Maksimalna razina komprimiranja"
 
-#: data/ui/preferences.ui:222
+#: data/ui/preferences.blp:171
 msgid "This can be more destructive for the image"
 msgstr "Ovo može biti destruktivnije za sliku"
 
-#: data/ui/menu.ui:6
-msgid "Bulk Compress Directory"
-msgstr "Mapa skupnog komprimiranja"
+#: data/ui/result-item-row.blp:8 data/ui/result-item-row.blp:34
+msgid "More Information"
+msgstr "Više informacija"
 
-#: data/ui/menu.ui:14
+#: data/ui/result-item-row.blp:18
+msgid ""
+"Compression was skipped because compressing the file would have resulted in "
+"a larger file size."
+msgstr ""
+"Kompresija je preskočena jer bi komprimiranje datoteke rezultiralo većom "
+"veličinom datoteke."
+
+#: data/ui/shortcuts-dialog.blp:6
+msgctxt "shortcuts dialog"
+msgid "General"
+msgstr "Općenito"
+
+#: data/ui/shortcuts-dialog.blp:9
+msgctxt "shortcuts dialog"
+msgid "Select File"
+msgstr "Odaberi datoteku"
+
+#: data/ui/shortcuts-dialog.blp:14
+msgctxt "shortcuts dialog"
+msgid "Preferences"
+msgstr "Postavke"
+
+#: data/ui/shortcuts-dialog.blp:19
+msgctxt "shortcuts dialog"
 msgid "Keyboard Shortcuts"
 msgstr "Tipkovni prečaci"
 
-#: data/ui/menu.ui:18
+#: data/ui/shortcuts-dialog.blp:24
+msgctxt "shortcuts dialog"
+msgid "Quit"
+msgstr "Zatvori aplikaciju"
+
+#: data/ui/window.blp:7
+msgid "Bulk Compress Directory"
+msgstr "Mapa skupnog komprimiranja"
+
+#: data/ui/window.blp:17
+msgid "Keyboard Shortcuts"
+msgstr "Tipkovni prečaci"
+
+#: data/ui/window.blp:22
 msgid "About Curtail"
 msgstr "O aplikaciji Curtail"
 
-#: data/ui/window.ui:17 src/window.py:189
+#: data/ui/window.blp:41 src/window.py:237
 msgid "Browse Files"
 msgstr "Pretraži datoteke"
 
-#: data/ui/window.ui:24
+#: data/ui/window.blp:48
 msgid "Clear Results"
 msgstr "Izbriši rezultate"
 
-#: data/ui/window.ui:38
+#: data/ui/window.blp:60
 msgid "Main Menu"
 msgstr "Glavni izbornik"
 
-#: data/ui/window.ui:49
+#: data/ui/window.blp:71
 msgid "_Change Mode"
 msgstr "Promijeni _modus"
 
-#: data/ui/window.ui:50
+#: data/ui/window.blp:72
 msgid "Images will be overwritten, proceed carefully"
 msgstr "Slike će se prepisati, nastavi s oprezom"
 
-#: data/ui/window.ui:58
+#: data/ui/window.blp:79
 msgid "Drop images here to compress them"
 msgstr "Za komprimiranje slika povuci i ispusti ih ovdje"
 
-#: data/ui/window.ui:64
+#: data/ui/window.blp:90
 msgid "_Browse Files"
 msgstr "_Pretraži datoteke"
 
-#: data/ui/window.ui:83
+#: data/ui/window.blp:105
 msgid "Lossless"
 msgstr "Bez gubitka"
 
-#: data/ui/window.ui:95
+#: data/ui/window.blp:110
 msgid "Lossy"
 msgstr "S gubitkom"
 
-#: src/compressor.py:89
-msgid "Compression has reached the configured timeout of {} seconds."
-msgstr "Komprimiranje je doseglo konfigurirano vremensko ograničenje od {} s."
+#: data/ui/window.blp:119
+msgid "Analyzing Images"
+msgstr "Analiziranje slika"
 
-#: src/compressor.py:93
-msgid "An unknown error has occurred"
-msgstr "Dogodila se nepoznata greška"
+#: data/ui/window.blp:120
+msgid "Analyzing your images before compression…"
+msgstr "Analiziranje tvojih slika prije komprimiranja …"
 
-#: src/compressor.py:102
+#: src/compressor.py:44
+msgid "An unknown error has occurred."
+msgstr "Dogodila se nepoznata greška."
+
+#: src/compressor.py:90
 msgid "Can't find the compressed file"
 msgstr "Komprimirana datoteka nije pronađena"
 
-#: src/tools.py:32
+#: src/preferences.py:212
+msgid "Select Export Directory"
+msgstr "Odaberi mapu za izvoz"
+
+#: src/tools.py:14
 msgid "All images"
 msgstr "Sve slike"
 
-#: src/tools.py:39
+#: src/tools.py:21
 msgid "PNG images"
 msgstr "PNG slike"
 
-#: src/tools.py:43
+#: src/tools.py:25
 msgid "JPEG images"
 msgstr "JPEG slike"
 
-#: src/tools.py:47
+#: src/tools.py:29
 msgid "WebP images"
 msgstr "WebP slike"
 
-#: src/tools.py:51
+#: src/tools.py:33
 msgid "SVG images"
 msgstr "SVG slike"
 
-#: src/tools.py:145 src/tools.py:152 src/tools.py:159 src/tools.py:166
-#: src/tools.py:173 src/tools.py:203
+#: src/tools.py:109 src/tools.py:116 src/tools.py:123 src/tools.py:130
+#: src/tools.py:137 src/tools.py:162
 msgid "Version not found"
 msgstr "Verzija nije pronađena"
 
-#: src/window.py:176
-msgid "Safe mode with '{}' suffix"
-msgstr "Slike se spremaju sa sufiksom „{}”."
+#: src/window.py:149
+msgid "Skipped"
+msgstr "Preskočeno"
 
-#: src/window.py:179
+#: src/window.py:181
+msgid "Open Image"
+msgstr "Otvori sliku"
+
+#: src/window.py:182
+msgid "Show in Folder"
+msgstr "Prikaži u mapi"
+
+#: src/window.py:227
 msgid "Overwrite mode"
 msgstr "Modus prepisivanja"
 
-#: src/window.py:206
+#: src/window.py:255
 msgid "Browse Directories"
 msgstr "Pretraži mape"
 
-#: src/window.py:231 src/window.py:237
+#: src/window.py:281 src/window.py:290
 msgid "Are you sure you want to compress images in these directories?"
 msgstr "Stvarno želiš komprimirati slike u ovim mapama?"
 
-#: src/window.py:232
+#: src/window.py:283
 msgid ""
 "All of the images in the directories selected and their subdirectories will "
 "be compressed. The original images will not be modified."
@@ -387,7 +496,7 @@ msgstr ""
 "Sve slike u odabranim mapama i njihovim podmapama će se komprimirati. "
 "Izvorne slike se neće mijenjati."
 
-#: src/window.py:238
+#: src/window.py:292
 msgid ""
 "All of the images in the directories selected and their subdirectories will "
 "be compressed and overwritten!"
@@ -395,26 +504,47 @@ msgstr ""
 "Sve slike u odabranim mapama i njihovim podmapama će se komprimirati i "
 "prepisati!"
 
-#: src/window.py:241
+#: src/window.py:297
 msgid "Cancel"
 msgstr "Odustani"
 
-#: src/window.py:242
+#: src/window.py:298
 msgid "Compress"
 msgstr "Komprimiraj"
 
-#: src/window.py:316
-msgid "This file doesn't exist."
-msgstr "Ova datoteka ne postoji."
+#: src/window.py:336
+msgid "No files found"
+msgstr "Nije pronađena nijedna datoteka"
 
-#: src/window.py:321
-msgid "Format of this file is not supported."
-msgstr "Format ove datoteke nije podržan."
-
-#: src/window.py:373
+#: src/window.py:387
 msgid "translator-credits"
 msgstr "Milo Ivir <mail@milotype.de>"
 
-#: src/window.py:377
+#: src/window.py:391
 msgid "Contributors"
 msgstr "Doprinositelji"
+
+#~ msgctxt "shortcut window"
+#~ msgid "General"
+#~ msgstr "Općenito"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "Postavke"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "Tipkovni prečaci"
+
+#~ msgid "Compression has reached the configured timeout of {} seconds."
+#~ msgstr ""
+#~ "Komprimiranje je doseglo konfigurirano vremensko ograničenje od {} s."
+
+#~ msgid "Safe mode with '{}' suffix"
+#~ msgstr "Slike se spremaju sa sufiksom „{}”."
+
+#~ msgid "This file doesn't exist."
+#~ msgstr "Ova datoteka ne postoji."
+
+#~ msgid "Format of this file is not supported."
+#~ msgstr "Format ove datoteke nije podržan."
